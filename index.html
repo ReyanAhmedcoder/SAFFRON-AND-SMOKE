@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron & Smoke — Modern Tandoor Kitchen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-mark">S&amp;S</span>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">॑</span>
+      <span class="brand-text">Saffron<em>&amp;</em>Smoke</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#story"><span>01</span>Story</a>
+      <a href="#menu"><span>02</span>Menu</a>
+      <a href="#events"><span>03</span>Events</a>
+      <a href="#gallery"><span>04</span>Gallery</a>
+      <a href="#reserve"><span>05</span>Reserve</a>
+    </nav>
+    <a href="#reserve" class="nav-cta">Book a Table</a>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <canvas id="emberCanvas" class="ember-canvas"></canvas>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-reveal>Est. in Kolkata &mdash; open every evening</p>
+    <h1 class="hero-title">
+      <span class="line" data-reveal>Fire finds its</span>
+      <span class="line accent" data-reveal>flavour<span class="hero-flame">🔥</span></span>
+      <span class="line" data-reveal>in the smoke.</span>
+    </h1>
+    <p class="hero-sub" data-reveal>A modern tandoor kitchen where slow-charred classics, hand-rolled breads and a wide table of Indian flavour meet under one roof. Every dish, plated with intent.</p>
+    <div class="hero-actions" data-reveal>
+      <a href="#reserve" class="btn btn-primary"><span>Reserve a Table</span></a>
+      <a href="#menu" class="btn btn-ghost"><span>Explore the Menu</span></a>
+    </div>
+  </div>
+  <div class="hero-scroll" data-reveal>
+    <span>Scroll</span>
+    <div class="hero-scroll-line"><i></i></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Saffron</span><span>·</span><span>Charcoal Smoke</span><span>·</span><span>Green Cardamom</span><span>·</span><span>Slow Marination</span><span>·</span><span>Stone-Ground Masala</span><span>·</span><span>Clay Oven</span><span>·</span><span>Hand-Rolled Naan</span><span>·</span><span>Saffron</span><span>·</span><span>Charcoal Smoke</span><span>·</span><span>Green Cardamom</span><span>·</span><span>Slow Marination</span><span>·</span><span>Stone-Ground Masala</span><span>·</span><span>Clay Oven</span><span>·</span><span>Hand-Rolled Naan</span><span>·</span>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="story-inner">
+    <div class="story-media" data-reveal>
+      <div class="story-frame">
+        <img src="https://images.unsplash.com/photo-1742599361539-f096753d1100?fm=jpg&q=80&w=1200&auto=format&fit=crop" alt="Chicken curry with rice at Saffron & Smoke" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="story-badge">
+        <strong>18</strong>
+        <span>years of the same clay oven</span>
+      </div>
+    </div>
+    <div class="story-copy">
+      <p class="eyebrow" data-reveal>Our Story</p>
+      <h2 data-reveal>A kitchen built<br>around the <span class="ital">tandoor</span>.</h2>
+      <p data-reveal>Saffron &amp; Smoke started as a single clay oven in a Kolkata courtyard. Today the oven is still the heart of the kitchen &mdash; everything from the first kebab to the last bread passes near its heat. We cook the way our grandmothers did: slow, unhurried, generous with spice.</p>
+      <div class="story-stats">
+        <div class="stat" data-count="46">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Dishes on the menu</span>
+        </div>
+        <div class="stat" data-count="12">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Whole spices ground fresh, daily</span>
+        </div>
+        <div class="stat" data-count="4">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Regional cuisines represented</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED / SIGNATURE -->
+<section class="signature">
+  <p class="eyebrow center" data-reveal>Chef&rsquo;s Signature</p>
+  <h2 class="center" data-reveal>Three plates worth<br>crossing the city for.</h2>
+  <div class="signature-grid">
+    <article class="sig-card" data-reveal>
+      <div class="sig-media">
+        <img src="https://images.unsplash.com/photo-1742599361498-79824d24e355?fm=jpg&q=80&w=1000&auto=format&fit=crop" alt="Butter Chicken served with rice" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="sig-info">
+        <h3>Butter Chicken</h3>
+        <p>Charred tandoori chicken folded into a velvet tomato-makhani gravy, finished with cream and kasuri methi.</p>
+        <span class="sig-price">₹460</span>
+      </div>
+    </article>
+    <article class="sig-card sig-card-lg" data-reveal>
+      <div class="sig-media">
+        <img src="https://images.unsplash.com/photo-1559528896-c5310744cce8?fm=jpg&q=80&w=1200&auto=format&fit=crop" alt="Hyderabadi Chicken Biryani" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="sig-info">
+        <h3>Hyderabadi Chicken Biryani</h3>
+        <p>Long-grain basmati layered with marinated chicken, fried onions and saffron milk, sealed and dum-cooked over embers.</p>
+        <span class="sig-price">₹420</span>
+      </div>
+    </article>
+    <article class="sig-card" data-reveal>
+      <div class="sig-media">
+        <img src="https://images.unsplash.com/photo-1742599361539-f096753d1100?fm=jpg&q=80&w=1000&auto=format&fit=crop" alt="Kadhai Chicken curry" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="sig-info">
+        <h3>Kadhai Chicken</h3>
+        <p>Wok-tossed chicken with bell pepper, crushed coriander seed and a coarse, fiery kadhai masala.</p>
+        <span class="sig-price">₹440</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <p class="eyebrow center" data-reveal>The Full Table</p>
+  <h2 class="center" data-reveal>Menu &amp; Prices</h2>
+  <p class="menu-sub center" data-reveal>All prices in Indian Rupees (₹). <span class="veg-key"><i class="dot veg"></i>Veg</span> <span class="veg-key"><i class="dot nonveg"></i>Non-Veg</span></p>
+
+  <div class="menu-tabs" id="menuTabs" data-reveal>
+    <button class="tab active" data-cat="starters">Starters</button>
+    <button class="tab" data-cat="mains">Tandoor &amp; Mains</button>
+    <button class="tab" data-cat="biryani">Biryani &amp; Rice</button>
+    <button class="tab" data-cat="breads">Breads</button>
+    <button class="tab" data-cat="desserts">Desserts</button>
+    <button class="tab" data-cat="beverages">Beverages</button>
+    <span class="tab-glider" id="tabGlider"></span>
+  </div>
+
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <p class="eyebrow center" data-reveal>What&rsquo;s On</p>
+  <h2 class="center" data-reveal>Events at Saffron &amp; Smoke</h2>
+  <div class="events-grid">
+    <article class="event-card" data-reveal>
+      <span class="event-day">FRI</span>
+      <h3>Chef&rsquo;s Table</h3>
+      <p>A six-course tasting menu at the pass, narrated by the chef. Limited to 8 guests, every Friday evening.</p>
+      <span class="event-price">₹2,400 per person</span>
+    </article>
+    <article class="event-card" data-reveal>
+      <span class="event-day">SAT</span>
+      <h3>Live Sufi Nights</h3>
+      <p>Live Sufi and qawwali music from 8 PM, paired with our small-plates bar menu on the terrace.</p>
+      <span class="event-price">No cover charge</span>
+    </article>
+    <article class="event-card" data-reveal>
+      <span class="event-day">SUN</span>
+      <h3>Family Brunch</h3>
+      <p>An unlimited spread of tandoor grills, curries, biryani and dessert, 12 PM &ndash; 3:30 PM.</p>
+      <span class="event-price">₹899 per person</span>
+    </article>
+    <article class="event-card" data-reveal>
+      <span class="event-day">OCT</span>
+      <h3>Diwali Feast</h3>
+      <p>A festive thali of regional specials, sweets and a complimentary diya for every table.</p>
+      <span class="event-price">₹1,650 per person</span>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <p class="eyebrow center" data-reveal>Inside the Kitchen</p>
+  <h2 class="center" data-reveal>A Look Around</h2>
+  <div class="gallery-grid">
+    <div class="gallery-item gi-1" data-reveal><div class="gallery-icon">🔥</div><span>The Tandoor</span></div>
+    <div class="gallery-item gi-2" data-reveal>
+      <img src="https://images.unsplash.com/photo-1559528896-c5310744cce8?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Biryani close up" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+    <div class="gallery-item gi-3" data-reveal><div class="gallery-icon">🌿</div><span>Fresh Herbs, Daily</span></div>
+    <div class="gallery-item gi-4" data-reveal>
+      <img src="https://images.unsplash.com/photo-1742599361498-79824d24e355?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Butter chicken close up" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+    <div class="gallery-item gi-5" data-reveal><div class="gallery-icon">🫓</div><span>Hand-Rolled Breads</span></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="testi-track" id="testiTrack">
+    <blockquote>
+      <p>“The butter chicken alone is worth the drive across town. Smoky, rich, perfectly balanced.”</p>
+      <cite>— Ananya R., Kolkata</cite>
+    </blockquote>
+    <blockquote>
+      <p>“Best biryani I&rsquo;ve had outside Hyderabad. The dum aroma hits before the plate even arrives.”</p>
+      <cite>— Rohit M., Salt Lake</cite>
+    </blockquote>
+    <blockquote>
+      <p>“Warm service, gorgeous plating, and the Sufi nights on Saturday are unmissable.”</p>
+      <cite>— Ishita D., Ballygunge</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- RESERVE -->
+<section class="reserve" id="reserve">
+  <canvas id="emberCanvas2" class="ember-canvas ember-canvas-alt"></canvas>
+  <div class="reserve-inner">
+    <div class="reserve-copy" data-reveal>
+      <p class="eyebrow">Reserve</p>
+      <h2>Save your table<br>near the fire.</h2>
+      <p>Tell us when you&rsquo;d like to visit and we&rsquo;ll hold your table. For parties larger than 10, call us directly.</p>
+      <div class="reserve-contact">
+        <p>📍 14 Camac Street, Kolkata 700016</p>
+        <p>📞 +91 98300 12345</p>
+        <p>🕐 6:00 PM &ndash; 11:30 PM, daily</p>
+      </div>
+    </div>
+    <form class="reserve-form" id="reserveForm" data-reveal>
+      <div class="field">
+        <input type="text" id="rName" required placeholder=" ">
+        <label for="rName">Full name</label>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <input type="date" id="rDate" required placeholder=" ">
+          <label for="rDate">Date</label>
+        </div>
+        <div class="field">
+          <input type="time" id="rTime" required placeholder=" ">
+          <label for="rTime">Time</label>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <input type="number" id="rGuests" min="1" max="20" value="2" required placeholder=" ">
+          <label for="rGuests">Guests</label>
+        </div>
+        <div class="field">
+          <select id="rOccasion">
+            <option value="">None</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Business</option>
+          </select>
+          <label class="static-label">Occasion</label>
+        </div>
+      </div>
+      <div class="field">
+        <input type="tel" id="rPhone" required placeholder=" ">
+        <label for="rPhone">Phone number</label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block"><span>Confirm Reservation</span></button>
+      <p class="form-success" id="formSuccess">✓ Table requested! We&rsquo;ll confirm by phone shortly.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <a href="#top" class="brand">
+      <span class="brand-mark">॑</span>
+      <span class="brand-text">Saffron<em>&amp;</em>Smoke</span>
+    </a>
+    <div class="footer-cols">
+      <div>
+        <h4>Visit</h4>
+        <p>14 Camac Street<br>Kolkata 700016</p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Mon &ndash; Sun<br>6:00 PM &ndash; 11:30 PM</p>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <p><a href="#">Instagram</a><br><a href="#">WhatsApp</a><br><a href="#">+91 98300 12345</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Saffron &amp; Smoke. All rights reserved.</span>
+    <span>Crafted with fire, smoke, and a little patience.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
